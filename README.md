@@ -1,6 +1,6 @@
-# hsf-india-IIT-Hydarabad-Apr2026
+# hsf-india-IIT-Hyderabad-Apr2026
 
-Supporting materials for the HSF-India Scientific Computing Workshop at IIT Hydarabad held Aprl 27 - May 1 2026. Find out more here: https://indico.cern.ch/event/1649043/
+Supporting materials for the HSF-India Scientific Computing Workshop at IIT Hyderabad held Aprl 27 - May 1 2026. Find out more here: https://indico.cern.ch/event/1649043/
 
 
 ## Course outline
