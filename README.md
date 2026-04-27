@@ -25,9 +25,9 @@ The lessons are meant to build on each other:
 First, clone this repository:
 
 ```shell
-git clone https://github.com/pfackeldey/HSF-India-Guwahati-ScientificPython.git
+git clone https://github.com/pfackeldey/HSF-India-Hyderabad-ScientificPython.git
 
-cd HSF-India-Guwahati-ScientificPython
+cd HSF-India-Hyderabad-ScientificPython
 ```
 
 Make sure you've [installed pixi](https://pixi.sh/latest/installation/) on your computer.
